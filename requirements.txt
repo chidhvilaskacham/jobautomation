@@ -1,0 +1,8 @@
+python-jobspy
+pandas
+python-docx
+selenium
+undetected-chromedriver
+python-dotenv
+setuptools
+docx2pdf
